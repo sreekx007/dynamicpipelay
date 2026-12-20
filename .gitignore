@@ -1,0 +1,36 @@
+# Reference PDFs stay local (copyright / confidentiality)
+references/pdf/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Results and scratch
+results/
+runs/
+*.h5
+*.npz
+scratch/
+
+# OrcaFlex files (licensed models and simulation outputs stay local)
+*.sim
+*.dat
+*.owr
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

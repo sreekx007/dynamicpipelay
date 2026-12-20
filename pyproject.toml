@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dynamicpipelay"
+version = "0.0.1"
+description = "Dynamic 3D corotational beam solver for subsea pipelay and PLET/ILT installation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+viz = ["pyvista>=0.43", "matplotlib>=3.8"]
+orcaflex = []  # OrcFxAPI comes with a licensed OrcaFlex installation, not from PyPI
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "benchmark: verification/validation cases from docs/BENCHMARKS.md (slower)",
+]
+
+[tool.ruff]
+line-length = 100
